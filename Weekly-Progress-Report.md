@@ -20,11 +20,14 @@ It was so fun to try new equipment that I had never used before. This time, I fo
 
 ### Images & Video
 ![IMG_6273](https://github.com/user-attachments/assets/358bf897-2883-4a4f-a6fd-049908b7d7cf)
+![IMG_6280](https://github.com/user-attachments/assets/e4662d84-3d25-4794-8ad5-92c845167b1d)
+
 
 
 ### Drawing
 <img width="588" alt="Screenshot 2024-09-05 at 1 56 02 PM" src="https://github.com/user-attachments/assets/3f4bd015-692b-4d6c-831e-7734a5a8b35d">
 <img width="395" alt="Screenshot 2024-09-05 at 12 57 03 PM" src="https://github.com/user-attachments/assets/26d23bf2-ddc0-4368-8c40-59adcf624d02">
+
 
 
 
